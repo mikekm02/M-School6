@@ -40,7 +40,7 @@
 																				  <br><br> <a href="https://www.wikihow.com/Add-a-Link-to-a-pi"><img src="Forever-Aloe-Lips_540x.jpg"></a><br>
 																				    <br><br> <a href="https://globaltechdotcom.wordpress.com/contact/"><img src="925593160s.jpg"></a><br>
 														  <a href="https://globaltechdotcom.wordpress.com/contact/"><img src=""https://i.beeimg.com/images/thumb/j24865421833-lg.jpg"></a><br>
-														  <a href="https://globaltechdotcom.wordpress.com/contact/"><img src="https://images2.imgbox.com/4c/fa/xMuoGlBz_o.jpg"></a>
+														  <a href="https://globaltechdotcom.wordpress.com/contact/"><img src="https://"></a>
 														    <br>Forever living Product 2024 copyright &copy; All Rights reserved.<br>
 																				  <a href="https://i.beeimg.com/images/thumb/j24865421833-lg.jpg">mike</a>
 														  
