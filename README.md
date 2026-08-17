@@ -9,7 +9,7 @@
 <a href="https://ascii2d.net/thumbnail/e/0/7/7/e077f22eda434c072e9e1ff2cd4aba90.jpg">Forever deodorant</a>
 														  
   <marquee behavior="scroll" direction="center">
-  <img src="profile_1_big (8).jpg" width="509" height="400" alt="moving product"/></marquee>
+  <img src=" width="509" height="400" alt="moving product"/></marquee>
 <marquee behavior="scroll"direction="center"> <font size=600>This is Michael flp Grab your Forever living Product Special deal...</marquee>
 <HTML>
 	<BODY>
